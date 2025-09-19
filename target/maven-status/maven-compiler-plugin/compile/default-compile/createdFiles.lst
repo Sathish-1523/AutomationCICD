@@ -1,0 +1,7 @@
+cognizant\pageobjects\Cartpage.class
+cognizant\pageobjects\CheckoutPage.class
+cognizant\pageobjects\Landingpage.class
+cognizant\pageobjects\Productcatalogue.class
+Abstractcomponents\Abstractcomp.class
+cognizant\pageobjects\ConfirmationPage.class
+cognizant\pageobjects\Orderpage.class
